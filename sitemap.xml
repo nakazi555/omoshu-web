@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://omoshuwa-podcast.com/episodes/ep-35.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://omoshuwa-podcast.com/episodes/ep-34.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
